@@ -133,6 +133,10 @@ The observation was flagged through SQL anomaly screening and retained pending s
 It has not been confirmed as a reporting error.
 
 ## Tableau Dashboards
+[Download Tableau Workbook](tableau/medicaid_analytics.twb)
+
+The workbook uses the CSV reporting datasets
+available in the tableau/ directory.
 
 ### Medicaid Enrollment Analytics
 
